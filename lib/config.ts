@@ -28,6 +28,11 @@ export const siteConfig = {
   hoursAr: "ساعات الدوام الداخلي غير منشورة على الموقع",
   addressAr: "عمّان، الأردن",
   promiseAr: "محاكاة الملصق ثلاثية الأبعاد ثم اعتماد التصميم بشرياً قبل الطباعة",
+  engine: "اعتماد تصميم",
+  gap: "الموقع قوي تقنياً لكن طلب العمل يمر بالدردشة. لا طابور اعتماد تصميم ظاهر.",
+  industry: "ملصقات وتغليف مرن منذ 2004",
+  hero: "العلامة لا تشتري آلة طباعة. تشتري ملصقاً يظهر على الرف من أول مرة — وأنت تعتمد البروفة",
+  websiteHost: "digitallabels.net",
   developer: { nameAr: "م. صهيب الصالح", phone: "962787523192", prefill: "DigitalLabels" },
 } as const;
 export function getDiscoveryFormUrl(): string { return readPublic("NEXT_PUBLIC_DISCOVERY_FORM_URL"); }
